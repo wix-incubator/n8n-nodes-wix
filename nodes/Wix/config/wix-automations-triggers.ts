@@ -804,6 +804,11 @@ export const wixAutomationsTriggers: {
 		triggerKey: 'wix_online_programs-member_pays_for_a_program',
 		displayName: 'Member pays for a program',
 	},
+	wixOnlinePrograms_wixOnlineProgramsMemberStartsAProgramPreview: {
+		appId: '2936472a-a1ed-4ae5-9f71-614313a9f4e7',
+		triggerKey: 'wix_online_programs-member_starts_a_program_preview',
+		displayName: 'Member starts a program preview',
+	},
 	wixOnlinePrograms_wixOnlineProgramsOfflinePaymentDeclined: {
 		appId: '2936472a-a1ed-4ae5-9f71-614313a9f4e7',
 		triggerKey: 'wix_online_programs-offline_payment_declined',
@@ -1112,6 +1117,18 @@ export const wixAutomationsTriggers: {
 				'domain_events_wix.ecom.v1.automation_trigger-order_confirmation_issued_to_merchant',
 			displayName: 'Eligible order placed',
 		},
+	wixStores_domainEventsWixEcomV1AutomationTriggerOrderFulfilledIssued: {
+		appId: '1380b703-ce81-ff05-f115-39571d94dfcd',
+		triggerKey:
+			'domain_events_wix.ecom.v1.automation_trigger-order_fulfilled_issued',
+		displayName: 'Automation Trigger Order Fulfilled Issued',
+	},
+	wixStores_domainEventsWixEcomV1AutomationTriggerOrderPaidIssued: {
+		appId: '1380b703-ce81-ff05-f115-39571d94dfcd',
+		triggerKey:
+			'domain_events_wix.ecom.v1.automation_trigger-order_paid_issued',
+		displayName: 'Order paid',
+	},
 	wixStores_domainEventsWixEcomV1AutomationTriggerOrderPaymentAdded: {
 		appId: '1380b703-ce81-ff05-f115-39571d94dfcd',
 		triggerKey:
@@ -1142,6 +1159,13 @@ export const wixAutomationsTriggers: {
 			'domain_events_wix.ecom.v1.automation_trigger-shipping_confirmation_issued',
 		displayName: 'Order shipped',
 	},
+	wixStores_domainEventsWixEcomV1AutomationTriggerUnfilteredOrderConfirmationIssuedToMerchant:
+		{
+			appId: '1380b703-ce81-ff05-f115-39571d94dfcd',
+			triggerKey:
+				'domain_events_wix.ecom.v1.automation_trigger-unfiltered_order_confirmation_issued_to_merchant',
+			displayName: 'Eligible order placed (all sales channels)',
+		},
 	wixStores_fnB56C6504E65648C4A245935C334Fd52B78Eb5D7F788854DdBca71598B432Bfd8:
 		{
 			appId: '1380b703-ce81-ff05-f115-39571d94dfcd',
